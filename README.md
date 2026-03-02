@@ -67,7 +67,10 @@ Follow the prompts to connect your Anthropic account.
 
 ```bash
 # Install uv (lightweight Python package manager)
+# macOS:
 brew install uv
+# Linux:
+# curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # Install spec-kit
 uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
@@ -196,7 +199,7 @@ All spec-kit commands are typed as messages inside an active Claude Code session
 
 ## Phase 2 — Implementation (superpowers)
 
-### The Handoff Between Phases
+## The Handoff Between Phases
 
 After `/speckit.tasks` produces the task list, copy it and provide it as context when starting `superpowers:writing-plans`:
 
@@ -253,10 +256,10 @@ After `/speckit.tasks` produces the task list, copy it and provide it as context
 **What it does:** Completes the development cycle once all tasks pass review.
 
 **Options presented:**
-1. Merge locally
-2. Push and open a Pull Request
-3. Keep the branch as-is
-4. Discard the branch
+1. Merge locally — choose this if you are working alone and don't need a review
+2. Push and open a Pull Request — choose this if your team reviews code before merging
+3. Keep the branch as-is — choose this if you want to continue working before merging
+4. Discard the branch — choose this to abandon the work
 
 ---
 
